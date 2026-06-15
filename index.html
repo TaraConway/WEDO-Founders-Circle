@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WEDO Founders Circle — Membership 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&family=Open+Sans:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#0025DF;--blue-dark:#001AA8;--blue-light:#E8ECFD;--red:#DD3333;--black:#000;--white:#FFF;--off-white:#F5F6FA;--gray:#EBEBEB;--text-mid:#444;--text-muted:#888}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sans',sans-serif;background:var(--off-white);color:var(--black);line-height:1.6;overflow-x:hidden}
+
+/* HERO */
+.hero{min-height:92vh;background:linear-gradient(135deg,#000a2e 0%,#0025DF 60%,#001AA8 100%);display:flex;align-items:center;position:relative;overflow:hidden;padding:5rem 3rem}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(221,51,51,0.12) 0%,transparent 60%)}
+.hero-stripe{position:absolute;bottom:0;left:0;right:0;height:5px;background:var(--red)}
+.hero-inner{max-width:1200px;margin:0 auto;width:100%;display:grid;grid-template-columns:1.1fr 0.9fr;gap:5rem;align-items:center;position:relative;z-index:2}
+.eyebrow{font-family:'Roboto Condensed',sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--red);margin-bottom:1.25rem;display:flex;align-items:center;gap:0.75rem}
+.eyebrow span{display:inline-block;width:2rem;height:2px;background:var(--red)}
+.hero h1{font-family:'Roboto Condensed',sans-serif;font-size:clamp(2.8rem,5.5vw,4.75rem);line-height:1.0;color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:-0.01em;margin-bottom:1.5rem}
+.hero h1 em{color:var(--red);font-style:normal}
+.hero-sub{font-size:1.1rem;color:rgba(255,255,255,0.75);margin-bottom:2.5rem;max-width:520px;line-height:1.8;font-weight:300}
+.cta-group{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-red{background:var(--red);color:#fff;padding:0.9rem 2.25rem;font-family:'Roboto Condensed',sans-serif;font-weight:700;font-size:0.95rem;letter-spacing:0.08em;text-decoration:none;text-transform:uppercase;border-radius:2px;display:inline-block;transition:background 0.2s,transform 0.1s}
+.btn-red:hover{background:#bb2222;transform:translateY(-1px)}
+.btn-outline{border:2px solid rgba(255,255,255,0.35);color:#fff;padding:0.875rem 2rem;font-family:'Roboto Condensed',sans-serif;font-weight:700;font-size:0.95rem;letter-spacing:0.08em;text-decoration:none;text-transform:uppercase;border-radius:2px;display:inline-block;transition:border-color 0.2s,background 0.2s}
+.btn-outline:hover{border-color:#fff;background:rgba(255,255,255,0.08)}
+.hero-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:4px;padding:2.5rem;border-top:4px solid var(--red)}
+.voices{display:flex;flex-direction:column;gap:1.25rem}
+.voice{padding:1.25rem 1.25rem 1.25rem 1.5rem;background:rgba(0,0,0,0.2);border-left:3px solid rgba(255,255,255,0.15);border-radius:0 2px 2px 0}
+.voice.red{border-left-color:var(--red)}
+.voice p{font-size:0.9rem;font-style:italic;color:rgba(255,255,255,0.8);line-height:1.65;font-weight:300}
+.voice-note{font-size:0.72rem;color:rgba(255,255,255,0.35);margin-top:0.5rem;font-style:normal;font-family:'Roboto Condensed',sans-serif;letter-spacing:0.05em;text-transform:uppercase}
+
+/* SECTIONS */
+section{padding:6rem 3rem}
+.container{max-width:1200px;margin:0 auto}
+.s-eyebrow{font-family:'Roboto Condensed',sans-serif;font-size:0.75rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--red);margin-bottom:0.6rem;display:flex;align-items:center;gap:0.6rem}
+.s-eyebrow::before{content:'';display:block;width:1.5rem;height:2px;background:var(--red)}
+.s-title{font-family:'Roboto Condensed',sans-serif;font-size:clamp(2rem,3.5vw,2.75rem);font-weight:700;line-height:1.1;color:var(--black);text-transform:uppercase;letter-spacing:-0.01em;margin-bottom:0.75rem}
+.s-title .blue{color:var(--blue)}
+.s-title .red{color:var(--red)}
+.s-sub{font-size:1rem;color:var(--text-mid);max-width:560px;line-height:1.8;font-weight:300}
+.split-header{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:end;margin-bottom:3rem;padding-bottom:2.5rem;border-bottom:1px solid var(--gray)}
+
+/* PROBLEM SECTION */
+.problem{background:#fff}
+.problem-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;margin-top:3rem}
+.problem-text h3{font-family:'Roboto Condensed',sans-serif;font-size:1.5rem;font-weight:700;text-transform:uppercase;margin-bottom:1rem;color:var(--black)}
+.problem-text p{font-size:0.95rem;color:var(--text-mid);line-height:1.8;font-weight:300;margin-bottom:1.25rem}
+.problem-text p strong{color:var(--black);font-weight:600}
+.pains{display:flex;flex-direction:column;gap:1rem}
+.pain-item{display:flex;align-items:flex-start;gap:1rem;padding:1.25rem;background:var(--off-white);border-radius:2px;border-left:3px solid var(--gray)}
+.pain-item.active{border-left-color:var(--red);background:#fdf5f5}
+.pain-icon{font-size:1.25rem;min-width:1.5rem}
+.pain-text{font-size:0.875rem;color:var(--text-mid);line-height:1.65;font-weight:300}
+.pain-text strong{color:var(--black);font-weight:600;display:block;margin-bottom:0.2rem}
+
+/* WHY JOIN */
+.why{background:var(--off-white)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.why-card{background:#fff;border:1px solid var(--gray);border-radius:2px;padding:2.25rem;border-top:4px solid var(--blue)}
+.why-card:nth-child(2){border-top-color:var(--red)}
+.why-card:nth-child(3){border-top-color:#222}
+.wc-icon{font-size:1.5rem;margin-bottom:1rem}
+.wc-title{font-family:'Roboto Condensed',sans-serif;font-weight:700;font-size:1.05rem;text-transform:uppercase;letter-spacing:0.03em;margin-bottom:0.6rem;color:var(--black)}
+.wc-body{font-size:0.875rem;color:var(--text-mid);line-height:1.75;font-weight:300}
+.wc-body li{margin-left:1rem;margin-top:0.3rem}
+
+/* WHAT'S INCLUDED */
+.included{background:#fff}
+.inc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:3rem}
+.inc-card{padding:2.25rem;background:var(--off-white);border:1px solid var(--gray);border-radius:2px;display:flex;gap:1.25rem;align-items:flex-start}
+.inc-n{font-family:'Roboto Condensed',sans-serif;font-size:2.5rem;font-weight:700;color:rgba(0,37,223,0.1);line-height:1;min-width:3rem}
+.inc-title{font-family:'Roboto Condensed',sans-serif;font-weight:700;font-size:1rem;text-transform:uppercase;letter-spacing:0.03em;color:var(--blue);margin-bottom:0.5rem}
+.inc-body{font-size:0.875rem;color:var(--text-mid);line-height:1.7;font-weight:300}
+
+/* FOR WHO */
+.forwhom{background:var(--blue-dark);padding:5rem 3rem}
+.forwhom .s-eyebrow{color:rgba(255,255,255,0.45)}
+.forwhom .s-eyebrow::before{background:var(--red)}
+.forwhom .s-title{color:#fff}
+.forwhom .s-sub{color:rgba(255,255,255,0.6)}
+.fw-layout{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:3rem;align-items:start}
+.fw-list{list-style:none}
+.fw-list li{display:flex;align-items:center;gap:0.75rem;padding:0.85rem 0;border-bottom:1px solid rgba(255,255,255,0.08);font-size:0.95rem;color:rgba(255,255,255,0.85);font-weight:300}
+.fw-list li:last-child{border-bottom:none}
+.fw-list li::before{content:'✓';color:var(--red);font-family:'Roboto Condensed',sans-serif;font-weight:700;font-size:0.85rem;min-width:1rem}
+.fw-aside{background:rgba(0,0,0,0.25);border-radius:4px;padding:2.5rem;border-top:4px solid var(--red)}
+.fw-aside-label{font-family:'Roboto Condensed',sans-serif;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:1rem}
+.fw-aside blockquote{font-size:1.1rem;font-style:italic;color:rgba(255,255,255,0.85);line-height:1.65;font-weight:300;border-left:3px solid var(--red);padding-left:1rem;margin-bottom:1.5rem}
+.fw-aside blockquote+blockquote{margin-top:1.25rem}
+
+/* PRICING */
+.pricing{background:var(--off-white)}
+.price-box{max-width:560px;margin:3rem auto 0;background:#fff;border:1px solid var(--gray);border-radius:4px;padding:3rem;text-align:center;border-top:5px solid var(--red)}
+.price-eyebrow{font-family:'Roboto Condensed',sans-serif;font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--text-muted);margin-bottom:0.75rem}
+.price-name{font-family:'Roboto Condensed',sans-serif;font-size:1.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.02em;color:var(--black);margin-bottom:1.5rem}
+.price-amount{font-family:'Roboto Condensed',sans-serif;font-size:4rem;font-weight:700;color:var(--blue);line-height:1}
+.price-amount sup{font-size:1.5rem;vertical-align:super;color:var(--blue)}
+.price-cadence{font-size:0.85rem;color:var(--text-muted);margin-top:0.35rem;margin-bottom:2rem;font-weight:300;letter-spacing:0.05em;text-transform:uppercase;font-family:'Roboto Condensed',sans-serif}
+.price-features{text-align:left;margin-bottom:2.5rem;border-top:1px solid var(--gray);padding-top:1.5rem}
+.pf{display:flex;align-items:center;gap:0.75rem;padding:0.6rem 0;border-bottom:1px solid var(--gray);font-size:0.875rem;color:var(--text-mid);font-weight:300}
+.pf:last-child{border-bottom:none}
+.pf::before{content:'✓';color:var(--red);font-weight:700;font-family:'Roboto Condensed',sans-serif;font-size:0.8rem}
+.price-box .btn-red{width:100%;font-size:1rem;padding:1rem}
+
+/* CTA FINAL */
+.fcta{background:var(--blue);padding:6rem 3rem;text-align:center;border-top:4px solid var(--red)}
+.fcta h2{font-family:'Roboto Condensed',sans-serif;font-size:clamp(2rem,4vw,3.25rem);font-weight:700;text-transform:uppercase;color:#fff;margin-bottom:1rem;line-height:1.1}
+.fcta h2 em{color:var(--red);font-style:normal}
+.fcta p{font-size:1rem;color:rgba(255,255,255,0.65);margin-bottom:2.5rem;max-width:540px;margin-left:auto;margin-right:auto;font-weight:300;line-height:1.8}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-stripe"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow"><span></span>WEDO Founders Circle · 2026</div>
+      <h1>Stop Building<br>Your Business<br><em>Alone.</em></h1>
+      <p class="hero-sub">You don't need another networking group. You need a room full of women who understand exactly what you're going through — and who have already solved some of the problems keeping you up at night.</p>
+      <div class="cta-group">
+        <a href="#join" class="btn-red">Become a Member</a>
+        <a href="#included" class="btn-outline">See What's Included</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="voices">
+        <div class="voice red">
+          <p>"I wish I had more people who understood what I'm going through."</p>
+          <div class="voice-note">Every founder, at some point</div>
+        </div>
+        <div class="voice">
+          <p>"I need access to women who have already solved the challenges I'm facing."</p>
+        </div>
+        <div class="voice">
+          <p>"I want meaningful connections — not more networking events where I leave with a stack of cards and zero momentum."</p>
+        </div>
+        <div class="voice">
+          <p>"I want to grow my business without feeling like I'm doing it alone."</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="container">
+    <div class="problem-layout">
+      <div class="problem-text">
+        <h3>The truth about building a business in Canada</h3>
+        <p>Entrepreneurship can be <strong>incredibly isolating.</strong> The decisions get harder as the stakes get higher. The people closest to you often don't understand the pressure. And most professional communities are either too surface-level to be useful, or too demanding to actually fit into your life.</p>
+        <p>You've probably been in rooms that felt like the wrong room. Events that left you exhausted. Communities that required you to show up and perform, rather than actually connect.</p>
+        <p><strong>This is different.</strong> WEDO Founders Circle is a curated membership built specifically for ambitious women founders who want real relationships, honest conversations, and access to a network that actually moves the needle.</p>
+      </div>
+      <div class="pains">
+        <div class="pain-item active">
+          <div class="pain-icon">🧠</div>
+          <div class="pain-text"><strong>Making high-stakes decisions without a sounding board</strong>Every founder eventually hits decisions they can't talk through with their team, their partner, or their friends. You need people who've been there.</div>
+        </div>
+        <div class="pain-item active">
+          <div class="pain-icon">🌐</div>
+          <div class="pain-text"><strong>A network that stops at your city limits</strong>Your next investor, collaborator, or customer might be in another province. The Founders Circle spans coast to coast.</div>
+        </div>
+        <div class="pain-item active">
+          <div class="pain-icon">⏱</div>
+          <div class="pain-text"><strong>Events that cost you a full day and deliver a handshake</strong>You don't have time for surface-level. Every Founders Circle touchpoint is intentionally designed for depth over volume.</div>
+        </div>
+        <div class="pain-item active">
+          <div class="pain-icon">🪞</div>
+          <div class="pain-text"><strong>Learning from people who have never run a business</strong>The Founders Circle gives you access to women who have actually scaled, pivoted, raised, sold, and built what you're trying to build.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY JOIN -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="split-header">
+      <div>
+        <div class="s-eyebrow">Why It Works</div>
+        <h2 class="s-title">Three Things<br><span class="red">Worth Paying For.</span></h2>
+      </div>
+      <p class="s-sub">Community is a competitive advantage. The founders who move fastest are rarely the ones who know the most — they're the ones who know the right people.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="wc-icon">🤝</div>
+        <div class="wc-title">Relationships That Actually Matter</div>
+        <div class="wc-body">
+          <p>Connect with women founders across Canada who are navigating the same terrain — different industries, same pressures.</p>
+          <br>
+          <p>Find collaborators, referral partners, advisors, investors, and friends. The kind of relationships that show up in your inbox six months after you met, with exactly the introduction you needed.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="wc-icon">💡</div>
+        <div class="wc-title">Insight From Women Who've Done It</div>
+        <div class="wc-body">
+          <p>Exclusive access to sessions with founders, operators, investors, and industry leaders who speak candidly about what actually worked — and what didn't.</p>
+          <br>
+          <p>No fluff. No sponsored content. Just the real version of entrepreneurship: growth, funding, leadership, sales, resilience, and the pivots nobody posts about on LinkedIn.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="wc-icon">🚀</div>
+        <div class="wc-title">Belonging to Something Bigger</div>
+        <div class="wc-body">
+          <p>WEDO is Canada's largest national network of women entrepreneurs. As a Founders Circle member, you're not just getting access to events — you're part of a movement that's actively changing what entrepreneurship looks like in this country.</p>
+          <br>
+          <p>That matters. And it opens doors that wouldn't open otherwise.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INCLUDED -->
+<section class="included" id="included">
+  <div class="container">
+    <div class="split-header">
+      <div>
+        <div class="s-eyebrow">Membership Includes</div>
+        <h2 class="s-title">Everything You Need.<br><span class="blue">Nothing You Don't.</span></h2>
+      </div>
+      <p class="s-sub">No content library you'll never open. No forum that turns into a ghost town. Just access to the people and conversations that help you move forward.</p>
+    </div>
+    <div class="inc-grid">
+      <div class="inc-card">
+        <div class="inc-n">01</div>
+        <div>
+          <div class="inc-title">Priority Access to WEDO Events</div>
+          <p class="inc-body">Early access and preferred member pricing for WEDO summits, conferences, and special events across Canada. First in, never left out.</p>
+        </div>
+      </div>
+      <div class="inc-card">
+        <div class="inc-n">02</div>
+        <div>
+          <div class="inc-title">Six Exclusive Member Sessions Per Year</div>
+          <p class="inc-body">Members-only virtual sessions featuring founder roundtables, expert conversations, fireside chats, and strategic growth discussions. Honest. Practical. Worth your two hours.</p>
+        </div>
+      </div>
+      <div class="inc-card">
+        <div class="inc-n">03</div>
+        <div>
+          <div class="inc-title">Curated Connections</div>
+          <p class="inc-body">Every session is designed to connect you with women who are aligned with your goals, your stage, and your ambitions. Intentional introductions — not random networking.</p>
+        </div>
+      </div>
+      <div class="inc-card">
+        <div class="inc-n">04</div>
+        <div>
+          <div class="inc-title">A National Network</div>
+          <p class="inc-body">Access to a growing community of women entrepreneurs from coast to coast. Whether you're launching, scaling, or preparing for your next chapter — you'll have people who get it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR WHOM -->
+<section class="forwhom" id="forwhom">
+  <div class="container">
+    <div class="split-header" style="border-bottom-color:rgba(255,255,255,0.12)">
+      <div>
+        <div class="s-eyebrow">Who It's For</div>
+        <h2 class="s-title">Built for Founders<br>Who Are <em style="color:var(--red);font-style:normal">Building.</em></h2>
+      </div>
+      <p class="s-sub" style="color:rgba(255,255,255,0.6)">The Founders Circle is for women who know that community is a competitive advantage — and who are ready to invest in theirs.</p>
+    </div>
+    <div class="fw-layout">
+      <ul class="fw-list">
+        <li>Founders and co-founders at any stage</li>
+        <li>Entrepreneurs and independent business owners</li>
+        <li>Growth-stage leaders ready to scale</li>
+        <li>Women turning a side business into something serious</li>
+        <li>Established founders expanding their network and impact</li>
+        <li>Women who believe the room you're in shapes what's possible</li>
+      </ul>
+      <div class="fw-aside">
+        <div class="fw-aside-label">What members are looking for</div>
+        <blockquote>"I want to grow my business without feeling like I'm doing it alone."</blockquote>
+        <blockquote>"I need access to women who have already solved the challenges I'm facing."</blockquote>
+        <blockquote>"I want meaningful connections — not more events where I leave with a stack of cards and zero follow-up."</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="join">
+  <div class="container">
+    <div class="split-header">
+      <div>
+        <div class="s-eyebrow">Membership Investment</div>
+        <h2 class="s-title">One Membership.<br><span class="red">One Community.</span></h2>
+      </div>
+      <p class="s-sub">No tiers. No upsells. One clear offering — because the value is in the room, not the pricing structure.</p>
+    </div>
+    <div class="price-box">
+      <div class="price-eyebrow">WEDO Founders Circle</div>
+      <div class="price-name">Annual Membership</div>
+      <div class="price-amount"><sup>$</sup>495</div>
+      <div class="price-cadence">CAD · Billed annually</div>
+      <div class="price-features">
+        <div class="pf">Priority access &amp; preferred pricing to WEDO summits</div>
+        <div class="pf">Six exclusive members-only virtual sessions per year</div>
+        <div class="pf">Curated introductions and national network access</div>
+        <div class="pf">Founder roundtables, fireside chats, and AMAs</div>
+        <div class="pf">Access to Canada's largest women entrepreneur network</div>
+      </div>
+      <a href="#" class="btn-red">Become a Member Today</a>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="fcta">
+  <h2>Your next opportunity is<br>one introduction <em>away.</em></h2>
+  <p>Your next investor, collaborator, customer, mentor, or breakthrough conversation could be waiting inside this community. Join women founders who are building what's next — together.</p>
+  <a href="#join" class="btn-red" style="font-size:1rem;padding:1rem 2.75rem">Join the Founders Circle</a>
+</section>
+
+</body>
+</html>
